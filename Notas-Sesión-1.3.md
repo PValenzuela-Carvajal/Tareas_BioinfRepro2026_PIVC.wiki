@@ -1,1 +1,7 @@
-Welcome to the Tareas_BioinfRepro2026_PIVC wiki!
+## Ejercicio 10: sparseMatrixStats (https://www.bioconductor.org/packages/release/bioc/html/sparseMatrixStats.html)
+
+Este paquete de Bioconductor permite calcular diversas estadísticas sobre matrices dispersas (*sparse matrices*), es decir, matrices que contienen una gran proporción de valores iguales a cero. Potencialmente, puede ser de utilidad para mi proyecto, ya que para validar mis simulaciones necesitaré trabajar con una matriz de genotipos de gran tamaño (19.600 individuos × 20.000 SNPs). Debido a sus dimensiones, espero almacenar esta matriz como un objeto de clase `dgCMatrix` en R, y `sparseMatrixStats` proporciona funciones optimizadas para realizar cálculos estadísticos sobre este tipo de estructuras.
+
+## Ejercicio 11: PCAtools (https://www.bioconductor.org/packages/release/bioc/html/PCAtools.html)
+
+Este paquete de Bioconductor permite realizar y explorar análisis de componentes principales (PCA). Puede ser útil para la validación de mis simulaciones, ya que uno de los análisis que realizaré consiste en evaluar si la variación genética presenta un patrón espacial consistente con la variación ambiental. En particular, el PCA permitirá visualizar la estructura de la variación genética y determinar si esta se organiza de acuerdo con los gradientes ambientales incorporados en el modelo de selección. De esta manera, constituye una herramienta complementaria para validar si las simulaciones reproducen el patrón esperado bajo el escenario de selección utilizado.
